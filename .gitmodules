@@ -1,0 +1,3 @@
+[submodule "themes/olivine"]
+	path = themes/olivine
+	url = git@github.com:dongryul-kim/olivine
